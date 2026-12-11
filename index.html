@@ -19,7 +19,7 @@
 <meta name="twitter:description" content="Estudio de Minecraft Java dedicado a la creación de modificaciones propias a tu gusto.">
 <meta name="twitter:image" content="https://zansumilmc.github.io/Mira-Productions/assets/baner.png">
 <meta name="theme-color" content="#0a0a0a">
-<link rel="icon" href="assets/logopage.png">
+<link rel="icon" href="assets/logopage.webp">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Anton&family=Inter:wght@400;600;700&display=swap">
 <style>
 :root{--red:#9C0000;--bg:#0a0a0a;--text:#FFFFFF;--line:rgba(255,255,255,.12);--muted:rgba(255,255,255,.7);--surface:rgba(255,255,255,.04);--disp:"Anton",Impact,"Arial Narrow",sans-serif;--font:"Inter",system-ui,"Segoe UI",sans-serif;--ease:cubic-bezier(.2,.7,.2,1)}
@@ -108,7 +108,6 @@ nav#nav a:hover,nav#nav a[aria-current=page]{color:#fff}
 @media(max-width:860px){.hero::after{background:linear-gradient(0deg,var(--bg) 5%,rgba(10,10,10,.7))}.terrain{width:100%;height:55%;opacity:.55}.news,.split,.hero{grid-template-columns:1fr}.hero{gap:32px;padding-top:40px}.hero .lead-story{min-height:380px}.pgrid{grid-template-columns:1fr}.pgrid .pcard{grid-column:auto!important;min-height:300px}.more{padding-left:0}.lead-story{min-height:400px}
 .burger{display:block}nav#nav{display:none;position:absolute;top:100%;left:0;right:0;background:var(--bg);flex-direction:column;padding:10px 5vw;border-bottom:1px solid var(--line)}nav#nav.open{display:flex}.ind,.top>.btn{display:none}}
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
-
 .tips{margin:6px 0 4px;gap:8px;font-size:.95rem}
 .mailbox{display:flex;flex-wrap:wrap;align-items:center;gap:12px;margin:12px 0 4px}
 .mail-addr{min-height:46px;padding:10px 18px;background:var(--surface);border:1px solid var(--line);border-radius:2px;color:#fff;font:600 .95rem var(--font);letter-spacing:.02em;cursor:pointer;word-break:break-all;text-align:left;transition:border-color .25s,box-shadow .25s}
@@ -179,7 +178,6 @@ nav#nav a:hover,nav#nav a[aria-current=page]{text-shadow:0 0 12px rgba(255,42,42
 .foot-bot{display:flex;justify-content:space-between;gap:8px 20px;flex-wrap:wrap;color:var(--muted);font-size:.75rem}
 .foot .zan{display:inline-block;padding:1px 10px;border:1px solid var(--neon);border-radius:99px;color:#fff;font-weight:700;letter-spacing:.04em;background:rgba(156,0,0,.3);text-shadow:0 0 8px var(--neon);box-shadow:0 0 12px rgba(255,42,42,.6),0 0 28px rgba(156,0,0,.5);transition:box-shadow .25s}
 .foot .zan:hover{box-shadow:0 0 18px rgba(255,42,42,.95),0 0 44px rgba(255,42,42,.5)}
-/* tarjetas simétricas */
 .pgrid .pcard{display:flex;flex-direction:column;grid-column:auto!important;min-height:0;background:#101010}
 .pcard::after{display:none}
 .pcard .media{position:relative;inset:auto;aspect-ratio:16/10;border-bottom:1px solid var(--line)}
@@ -192,7 +190,6 @@ nav#nav a:hover,nav#nav a[aria-current=page]{text-shadow:0 0 12px rgba(255,42,42
 .pcard{transition:border-color .3s,box-shadow .3s,transform .35s var(--ease)}
 @media(max-width:1000px){.pgrid{grid-template-columns:repeat(2,1fr)}}
 @media(max-width:600px){.pgrid{grid-template-columns:1fr}}
-/* reproductor minimal, arriba a la izquierda */
 .player{position:fixed;top:78px;left:16px;z-index:40}
 .pl-box{width:min(360px,calc(100vw - 32px));background:rgba(10,10,10,.88);backdrop-filter:blur(10px);border:1px solid rgba(255,42,42,.28);border-radius:10px;box-shadow:0 0 20px rgba(156,0,0,.35)}
 .pl-bar{display:flex;align-items:center;gap:2px;padding:4px 6px}
@@ -211,7 +208,6 @@ nav#nav a:hover,nav#nav a[aria-current=page]{text-shadow:0 0 12px rgba(255,42,42
 .pl-list button{display:block;width:100%;text-align:left;background:none;border:0;border-radius:4px;color:var(--muted);padding:8px 10px;font:inherit;font-size:.82rem;cursor:pointer}
 .pl-list button:hover{background:rgba(255,255,255,.06);color:#fff}
 .pl-list button[aria-current=true]{color:#fff;box-shadow:inset 3px 0 0 var(--neon)}
-/* animaciones */
 .hero-bg.has-img::after{animation:kb 36s ease-in-out infinite alternate}
 @keyframes kb{to{transform:scale(1.07)}}
 .top::after{content:"";position:absolute;left:0;bottom:-1px;width:100%;height:1px;background:linear-gradient(90deg,transparent,var(--neon),transparent) -40% 0/40% 100% no-repeat;animation:sweep 7s linear infinite;pointer-events:none}
@@ -242,7 +238,6 @@ main{flex:1 0 auto;width:100%}
 .embed iframe{width:100%;height:560px;border:1px solid var(--line);border-radius:4px;background:#1b1b1b}
 .embed p a{text-decoration:underline;text-decoration-color:var(--red);text-underline-offset:3px}
 .beta-warn{padding:12px 14px;border-left:3px solid var(--neon);background:rgba(156,0,0,.18);color:#fff}
-/* ===== Movimiento extra ===== */
 .progress{position:fixed;top:0;left:0;height:3px;width:100%;z-index:60;transform-origin:left;transform:scaleX(var(--p,0));background:linear-gradient(90deg,var(--red),var(--neon));box-shadow:0 0 12px var(--neon);pointer-events:none}
 .embers{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}
 .hero-in{transform:translateY(calc(var(--py,0)*1px));opacity:var(--po,1);will-change:transform}
@@ -264,11 +259,8 @@ main{flex:1 0 auto;width:100%}
 .pcard:hover .media::after{transform:translateX(120%)}
 .rip{position:absolute;border-radius:50%;background:rgba(255,255,255,.35);transform:scale(0);animation:rip .6s ease-out forwards;pointer-events:none}
 @keyframes rip{to{transform:scale(1);opacity:0}}
-
-/* ===== Carrusel: evita que la tarjeta parpadee al cambiar ===== */
 .nv-slide .lead-story{animation:neon 5s ease-in-out infinite!important}
 html,body{overflow-x:hidden}
-/* ===== Contacto (imagen a la izquierda, formulario a la derecha) ===== */
 .contact{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.3fr);gap:56px;align-items:start}
 .contact.no-img{grid-template-columns:1fr;max-width:760px}
 .contact-img{position:sticky;top:90px;display:grid;place-items:center;padding:24px}
@@ -290,7 +282,6 @@ html,body{overflow-x:hidden}
 .cform .hint{margin:-8px 0 0 4px;font-size:.78rem;color:var(--muted)}
 .cform .row{margin:4px 0 0}
 .embed .media{width:100%}
-/* ===== Celulares: menos efectos pesados para que cargue fluido ===== */
 @media(max-width:860px),(pointer:coarse){
   .contact{grid-template-columns:1fr;gap:32px}
   .contact-img{position:static;padding:0}
@@ -303,6 +294,7 @@ html,body{overflow-x:hidden}
   .intro-in::before,.intro-in::after{display:none}
 }
 </style>
+<style>html{scrollbar-color:#9C0000 #0a0a0a;scrollbar-width:thin}::-webkit-scrollbar{width:10px}::-webkit-scrollbar-track{background:#0a0a0a}::-webkit-scrollbar-thumb{background:#9C0000;border-radius:10px;border:2px solid #0a0a0a}::-webkit-scrollbar-thumb:hover{background:#c40000}#social.grid{grid-template-columns:repeat(auto-fit,minmax(200px,1fr))}</style>
 </head>
 <body class="locked">
 <noscript><style>.intro{display:none}body.locked{overflow:auto}</style><p style="padding:24px">Activa JavaScript para ver esta página.</p></noscript>
@@ -316,7 +308,7 @@ html,body{overflow-x:hidden}
 </div>
 <a class="skip" href="#main">Saltar al contenido</a>
 <header class="top">
-  <a class="logo" href="#inicio" aria-label="Mira Productions, inicio"><img src="assets/logopage.png" alt="Mira Productions"></a>
+  <a class="logo" href="#inicio" aria-label="Mira Productions, inicio"><img src="assets/logopage.webp" alt="Mira Productions"></a>
   <button class="burger" aria-label="Abrir menú" aria-expanded="false" aria-controls="nav">Menú</button>
   <nav id="nav" aria-label="Principal"></nav>
   <a class="btn" href="#contacto">Contactar</a>
@@ -335,105 +327,54 @@ html,body{overflow-x:hidden}
       <button class="scroll" data-scroll>Proyectos<i></i></button>
     </div>
     <div class="wrap"><h2>Proyectos actuales</h2><div id="home-projects" class="pgrid"></div></div>
+    <div class="wrap"><h2>Redes sociales</h2><div id="social" class="grid"></div></div>
     <div class="wrap cta"><h2>¿Tienes una idea para Minecraft?</h2><p>Descríbenos tu objetivo y lo plasmamos lo mejor posible hasta considerar el proyecto terminado.</p><a class="btn" href="#contacto">Contactar</a></div>
   </section>
-
   <section class="view" id="v-presentacion" hidden>
     <div class="wrap"><h1>Presentación</h1>
       <div><h2>¿Quiénes somos?</h2><p class="statement" data-about1></p></div>
       <h2>Nuestro equipo</h2>
       <p>Las personas que forman Mira Productions.</p>
-      <img class="team" src="assets/banercontodos.png" alt="Equipo de Mira Productions">
+      <img class="team" src="assets/banercontodos.webp" alt="Equipo de Mira Productions">
     </div>
   </section>
-
   <section class="view" id="v-proyectos" hidden>
     <div class="wrap"><h1>Proyectos actuales</h1><div id="filters" class="row" role="group" aria-label="Filtrar por categoría"></div><div id="projects" class="pgrid"></div></div>
   </section>
-
   <section class="view" id="v-servicios" hidden>
     <div class="wrap"><h1>Servicios</h1><div id="services" class="services"></div></div>
   </section>
-
   <section class="view" id="v-contacto" hidden>
     <div class="wrap contact">
-      <div class="contact-img"><img src="assets/logoori.png" alt="Mira Productions" onerror="if(!this.dataset.f){this.dataset.f=1;this.src='assets/logopage.png'}else{this.closest('.contact').classList.add('no-img');this.parentNode.remove()}"></div>
+      <div class="contact-img"><img src="assets/logoori.webp" alt="Mira Productions" onerror="if(!this.dataset.f){this.dataset.f=1;this.src='assets/logopage.webp'}else{this.closest('.contact').classList.add('no-img');this.parentNode.remove()}"></div>
       <div class="contact-info">
         <h1>Contacto</h1>
-        <p>Si tienes una idea para tu evento, necesitas una modificación a tu medida o quieres conocer cómo trabajamos, escríbenos. En Mira Productions atendemos cada solicitud de forma personalizada: revisamos tu propuesta, evaluamos su alcance y te respondemos con un plan claro para llevarla a cabo.</p>
-        <p>¿Tienes una idea y no sabes por dónde empezar? ¡Contáctanos y trabajemos juntos!</p>
-        <p>Contacto:</p>
-        <div class="mailbox">
-          <button class="mail-addr" type="button" id="mail-addr" data-copy aria-label="Copiar correo electrónico"></button>
-          <button class="btn ghost" type="button" id="copy-mail" data-copy>Copiar correo</button>
-          <a class="btn ghost" href="https://discord.com/invite/kjtfQrsrtH" target="_blank" rel="noopener noreferrer">Discord</a>
-        </div>
-        <span class="skip" id="copy-status" role="status"></span>
-        <form class="cform" id="cform" novalidate>
+        <p>Cuéntanos tu idea, la fecha y cuántos participantes esperas. Te respondemos con un plan claro.</p>
+<p class="meta">O escríbenos por <a href="https://discord.com/invite/kjtfQrsrtH" target="_blank" rel="noopener">Discord</a>.</p>
+        <form class="cform" id="cform" action="https://formsubmit.co/capibarastudios.eventos@gmail.com" method="POST" novalidate>
+<input type="hidden" name="_template" value="table"><input type="hidden" name="_captcha" value="false">
           <div class="two">
             <input name="nombre" required autocomplete="name" placeholder="Nombre *" aria-label="Nombre">
             <input name="correo" type="email" required autocomplete="email" inputmode="email" pattern="[^@\s]+@[^@\s]+\.[^@\s]+" placeholder="Correo electrónico *" aria-label="Correo electrónico">
           </div>
           <input name="asunto" required placeholder="Asunto *" aria-label="Asunto">
           <div class="fld area"><label for="f-msg">Mensaje <b>*</b></label><textarea id="f-msg" name="mensaje" rows="4" required placeholder="Escribe tu mensaje para nosotros aquí."></textarea></div>
-          <p class="hint">Recuerda incluir tu idea, el servicio que necesitas, la fecha estimada y el número de participantes.</p>
           <input type="text" name="_honey" tabindex="-1" autocomplete="off" style="display:none">
-          <div class="row"><button class="btn" type="submit">Enviar mensaje</button><button class="btn ghost" type="button" id="copy-msg">Copiar mensaje</button></div>
+          <div class="row"><button class="btn" type="submit">Enviar mensaje</button></div>
           <p class="meta" id="cform-status" role="status"></p>
         </form>
       </div>
     </div>
   </section>
-
-  <section class="view" id="v-redes" hidden>
-    <div class="wrap"><h1>Redes Sociales</h1><div id="social" class="grid"></div></div>
-  </section>
-
-  <section class="view" id="v-launcher" hidden>
-    <div class="wrap narrow"><h1>Descarga de Launcher</h1>
-      <p data-launcher-text></p><p><strong id="l-status"></strong></p>
-      <details class="note warn">
-        <summary><span>Versión beta · Mira Launcher 1.2.10</span><i class="plus" aria-hidden="true"></i></summary>
-        <div class="note-body">
-          <p class="beta-warn">Esta es una versión beta del Launcher de Mira. Puede presentar errores y cambiar antes del lanzamiento oficial.</p>
-          <p>Esta versión reúne las mejoras y correcciones de las últimas actualizaciones.</p>
-          <h3>Instancias y eventos</h3>
-          <ul>
-            <li>Nuevo catálogo para descubrir y descargar eventos públicos desde el launcher.</li>
-            <li>Eventos privados por código y eventos exclusivos por contraseña.</li>
-            <li>Las tarjetas muestran el icono configurado para cada instancia, sin usar su fondo como portada.</li>
-            <li>Panel web para administrar instancias, archivos e importar modpacks de Modrinth.</li>
-          </ul>
-          <h3>Launcher</h3>
-          <ul>
-            <li>Inicio de sesión con Microsoft o con nick local, según la configuración.</li>
-            <li>Galería de skins guardadas y predeterminadas, con vista 3D.</li>
-            <li>MiraConnect para conectar al servidor al iniciar y reintentar tras una desconexión.</li>
-            <li>Discord Rich Presence con información de la instancia.</li>
-            <li>Nuevos ajustes de pantalla completa, aceleración gráfica y cierre en segundo plano. La RAM predeterminada es 4096 MiB mínima y 6144 MiB máxima.</li>
-          </ul>
-          <h3>Errores corregidos</h3>
-          <ul>
-            <li>Mejorada la carga de mods protegidos y la presentación del progreso de descarga.</li>
-            <li>Corregido el fallo del visor 3D de skins y el error del catálogo al conectar con un webhost anterior.</li>
-            <li>Al cerrar Mira mientras juegas, ahora puedes enviarlo a segundo plano, cancelar o cerrar también Minecraft.</li>
-          </ul>
-        </div>
-      </details>
-      <div class="row"><a id="l-btn" class="btn" role="link"></a></div>
-    </div>
-  </section>
-
   <section class="view" id="v-tienda" hidden>
     <div class="wrap"><h1>Tienda</h1><p data-shop-text></p><a id="shop-btn" class="btn"></a><div id="products" class="products"></div></div>
   </section>
-
   <section class="view" id="v-detalle" hidden><div class="wrap narrow" id="detail"></div></section>
   <section class="view" id="v-404" hidden><div class="wrap"><h1>Página no encontrada</h1><a class="btn" href="#inicio">Volver al inicio</a></div></section>
 </main>
 <footer class="foot">
   <div class="foot-top">
-    <a class="foot-brand" href="#inicio" aria-label="Mira Productions, inicio"><img src="assets/logopage.png" alt=""><strong>Mira Productions</strong></a>
+    <a class="foot-brand" href="#inicio" aria-label="Mira Productions, inicio"><img src="assets/logopage.webp" alt=""><strong>Mira Productions</strong></a>
     <nav id="foot-nav" aria-label="Pie de página"></nav>
   </div>
   <div class="foot-bot">
@@ -457,43 +398,13 @@ html,body{overflow-x:hidden}
   </div>
 </div>
 <script>
-/* =====================================================================
-   NOVEDADES  (lo que sale en "Novedades" del Inicio)
-   Para agregar una: copia un bloque { ... }, pégalo dentro de la lista
-   y cambia los datos. Las más recientes (por fecha) salen primero.
-
-   id          nombre único, sin espacios (ej. "nuevo-evento")
-   title       título de la tarjeta
-   description texto corto de la tarjeta
-   image       imagen principal (ej. "assets/mi-foto.png")
-   images      (opcional) fotos extra que salen al abrir la novedad
-   text        (opcional) texto largo; separa párrafos con \n
-   date        "AAAA-MM-DD"
-   category    etiqueta: "Studio", "Evento", "Anuncio", "Próximamente"...
-   project     (opcional) id de un proyecto: agrega el botón "Ver proyecto"
-   link        (opcional) botón "Más información" con tu enlace
-   published   true = visible · false = oculta (sin borrarla)
-   featured    true = sale como la tarjeta grande
-   ===================================================================== */
 const NEWS = [
-  { id: "proximamente", title: "????", description: "??? proyecto", image: "assets/eventprox.png", date: "2026-10-14", category: "Próximamente", link: "", published: true, featured: true },
-  { id: "n-reinosmp", title: "ReinoSmp", description: "Inicia el 20 de octubre de 2026. Remake del ReinoSmp de Flex Vega con 56 participantes.", image: "assets/reinosmp.png", date: "2026-10-13", category: "Próximamente", project: "reinosmp", link: "", published: true, featured: false },
-  { id: "n-capybara-games", title: "Capybara Games", description: "Squid Game creado 100% por nosotros desde cero, inspirado en México y con juegos totalmente nuevos.", image: "assets/capybaragames.png", date: "2026-10-12", category: "Próximamente", project: "capybara-games", link: "", published: true, featured: false },
-  { id: "n-salvando-la-navidad", title: "Salvando La Navidad", description: "Hardcore inspirado en el evento de Westcol, de la mano de Bandejita Paisa. Máximo 100 invitados.", image: "assets/salvandonavi.png", date: "2026-10-11", category: "Próximamente", project: "salvando-la-navidad", link: "", published: true, featured: false },
-  { id: "n-capysafio-2", title: "Capysafio 2", description: "Uno de nuestros proyectos más ambiciosos. Próximamente en 2027.", image: "assets/capysafio.png", date: "2026-10-10", category: "Próximamente", project: "capysafio-2", link: "", published: true, featured: false },
-
-  /* EJEMPLO (cámbiale published a true para verla):
-  { id: "novedad-studio", title: "Nuevo setup del studio", description: "Te mostramos cómo quedó.", image: "assets/setup1.png",
-    images: ["assets/setup2.png", "assets/setup3.png"], text: "Primer párrafo.\nSegundo párrafo.",
-    date: "2026-10-15", category: "Studio", link: "", published: true, featured: false },
-  */
+  { id: "proximamente", title: "????", description: "??? proyecto", image: "assets/eventprox.webp", date: "2026-10-14", category: "Próximamente", link: "", published: true, featured: true },
+  { id: "n-reinosmp", title: "ReinoSmp", description: "Inicia el 20 de octubre de 2026. Remake del ReinoSmp de Flex Vega con 56 participantes.", image: "assets/reinosmp.webp", date: "2026-10-13", category: "Próximamente", project: "reinosmp", link: "", published: true, featured: false },
+  { id: "n-capybara-games", title: "Capybara Games", description: "Squid Game creado 100% por nosotros desde cero, inspirado en México y con juegos totalmente nuevos.", image: "assets/capybaragames.webp", date: "2026-10-12", category: "Próximamente", project: "capybara-games", link: "", published: true, featured: false },
+  { id: "n-salvando-la-navidad", title: "Salvando La Navidad", description: "Hardcore inspirado en el evento de Westcol, de la mano de Bandejita Paisa. Máximo 100 invitados.", image: "assets/salvandonavi.webp", date: "2026-10-11", category: "Próximamente", project: "salvando-la-navidad", link: "", published: true, featured: false },
+  { id: "n-capysafio-2", title: "Capysafio 2", description: "Uno de nuestros proyectos más ambiciosos. Próximamente en 2027.", image: "assets/capysafio.webp", date: "2026-10-10", category: "Próximamente", project: "capysafio-2", link: "", published: true, featured: false },
 ];
-
-/* =====================================================================
-   CONFIGURACIÓN DEL SITIO
-   Textos, enlaces, proyectos, servicios y tienda se editan aquí.
-   No hace falta tocar nada más abajo.
-   ===================================================================== */
 const SITE_CONFIG = {
   brand: { name: "Mira Productions", slogan: "Minecraft Events Creators",
     description: "Estudio de Minecraft Java dedicado a la creación de modificaciones propias a tu gusto." },
@@ -509,7 +420,6 @@ const SITE_CONFIG = {
   rights: "© Mira Productions. Todos los derechos reservados.",
   texts: {
     about1: "Mira Productions, un estudio de Minecraft Java dedicado específicamente a la creación de modificaciones propias a tu gusto para cumplir tu objetivo en base a una descripción. Ofrecemos varios tipos, servicios y maneras para cumplir tu idea y plasmarla lo mejor posible para considerar el proyecto como terminado.",
-    launcherText: "Nuestro launcher está próximo a salir. Ya puedes probar la beta para Windows.",
     shopText: "Visita nuestra tienda de Ko-fi."
   },
   playlist: [
@@ -521,18 +431,16 @@ const SITE_CONFIG = {
     { title: "Setup oficial de The Island", description: "Gracias TheDoxito por el setup!", url: "https://ko-fi.com/s/e1d4f239ae" },
     { title: "Modificación de AG 2 con permiso", description: 'El AG original es <a href="https://ko-fi.com/s/805d89cb11" target="_blank" rel="noopener noreferrer">aquí</a> (requisito para comprar este setup).', url: "https://ko-fi.com/s/6c7c36b426" }
   ],
-  /* formEndpoint: servicio que envía el formulario directo al correo (ahora FormSubmit). Vacío = abre la app de correo */
   contact: { email: "capibarastudios.eventos@gmail.com", formEndpoint: "https://formsubmit.co/ajax/capibarastudios.eventos@gmail.com" },
-  launcher: { status: "beta", downloadUrl: "https://launcher.carbonzdev.me/updates/win/Mira-Setup-1.2.9-x64.exe" },
   news: NEWS,
   projects: [
-    { id: "mega-hardcore", title: "Mega Hardcore", facts: ["Inspirado en Minecraft Extr3mo", "200 invitados", "Ganador: Yuma"], description: "Evento inspirado en Minecraft Extr3mo. 200 invitados, ganador Yuma.", image: "assets/megahardc.png", category: "Terminados", status: "Finalizado", featured: false },
-    { id: "salvando-la-navidad", title: "Salvando La Navidad", facts: ["Hardcore inspirado en el evento de Westcol", "Con Bandejita Paisa", "Máximo 100 invitados"], description: "Evento creado por Mira Productions de la mano de Bandejita Paisa. Hardcore inspirado en el evento de Westcol. 100 invitados máximo.", image: "assets/salvandonavi.png", category: "Próximos", status: "Próximamente", featured: false },
-    { id: "reinosmp", title: "ReinoSmp", facts: ["Inspirado en ReinoSmp de Flex Vega", "56 participantes", "Inicia el 20/octubre/2026"], description: "Inicia el día 20/octubre/2026. Evento inspirado en ReinoSmp de Flex Vega, un remake prácticamente igual con 56 participantes.", image: "assets/reinosmp.png", category: "Próximos", status: "Próximamente", featured: true },
-    { id: "capybara-games", title: "Capybara Games", facts: ["Squid Game creado desde cero", "Inspirado en México", "Todos los juegos nuevos"], description: "Evento de Squid Game 100% creado por nosotros desde 0, inspirado en México y con todos los juegos totalmente nuevos.", image: "assets/capybaragames.png", category: "Próximos", status: "Próximamente", featured: true },
-    { id: "the-island", title: "The Island", facts: ["Battle royale con TheDoxito", "Escenas y armas personalizadas"], description: "Battle royale creado por TheDoxito y Mira Productions, con escenas, armas personalizadas, etc.", image: "assets/theisland.png", category: "Terminados", status: "Terminado", featured: false },
-    { id: "ag-games-25", title: "AG Games 2.5", facts: ["Modificación de AG 2", "Adaptado a Morpher", "Repetición el 24/octubre/2026"], description: "Modificación de AG 2 con todos los juegos cambiados, adaptado a Morpher y escenas extras.", image: "assets/agames2.png", category: "Terminados", status: "Terminado (Repetición el 24/octubre/2026)", featured: true },
-    { id: "capysafio-2", title: "Capysafio 2", facts: ["Uno de nuestros proyectos más ambiciosos"], description: "Uno de nuestros proyectos más ambiciosos.", image: "assets/capysafio.png", category: "Próximos", status: "Próximamente en 2027", featured: false }
+    { id: "mega-hardcore", title: "Mega Hardcore", facts: ["Inspirado en Minecraft Extr3mo", "200 invitados", "Ganador: Yuma"], description: "Evento inspirado en Minecraft Extr3mo. 200 invitados, ganador Yuma.", image: "assets/megahardc.webp", category: "Terminados", status: "Finalizado", featured: false },
+    { id: "salvando-la-navidad", title: "Salvando La Navidad", facts: ["Hardcore inspirado en el evento de Westcol", "Con Bandejita Paisa", "Máximo 100 invitados"], description: "Evento creado por Mira Productions de la mano de Bandejita Paisa. Hardcore inspirado en el evento de Westcol. 100 invitados máximo.", image: "assets/salvandonavi.webp", category: "Próximos", status: "Próximamente", featured: false },
+    { id: "reinosmp", title: "ReinoSmp", facts: ["Inspirado en ReinoSmp de Flex Vega", "56 participantes", "Inicia el 20/octubre/2026"], description: "Inicia el día 20/octubre/2026. Evento inspirado en ReinoSmp de Flex Vega, un remake prácticamente igual con 56 participantes.", image: "assets/reinosmp.webp", category: "Próximos", status: "Próximamente", featured: true },
+    { id: "capybara-games", title: "Capybara Games", facts: ["Squid Game creado desde cero", "Inspirado en México", "Todos los juegos nuevos"], description: "Evento de Squid Game 100% creado por nosotros desde 0, inspirado en México y con todos los juegos totalmente nuevos.", image: "assets/capybaragames.webp", category: "Próximos", status: "Próximamente", featured: true },
+    { id: "the-island", title: "The Island", facts: ["Battle royale con TheDoxito", "Escenas y armas personalizadas"], description: "Battle royale creado por TheDoxito y Mira Productions, con escenas, armas personalizadas, etc.", image: "assets/theisland.webp", category: "Terminados", status: "Terminado", featured: false },
+    { id: "ag-games-25", title: "AG Games 2.5", facts: ["Modificación de AG 2", "Adaptado a Morpher", "Repetición el 24/octubre/2026"], description: "Modificación de AG 2 con todos los juegos cambiados, adaptado a Morpher y escenas extras.", image: "assets/agames2.webp", category: "Terminados", status: "Terminado (Repetición el 24/octubre/2026)", featured: true },
+    { id: "capysafio-2", title: "Capysafio 2", facts: ["Uno de nuestros proyectos más ambiciosos"], description: "Uno de nuestros proyectos más ambiciosos.", image: "assets/capysafio.webp", category: "Próximos", status: "Próximamente en 2027", featured: false }
   ],
   services: [
     { id: "mods", title: "Modificaciones propias", description: "Creación de modificaciones propias para Minecraft Java a tu gusto, para cumplir tu objetivo en base a una descripción.", icon: "M8 6l-6 6 6 6M16 6l6 6-6 6" },
@@ -543,7 +451,6 @@ const SITE_CONFIG = {
     { id: "realizacion", title: "Realización del evento", description: "Ayuda en la realización de tu evento.", icon: "M12 2l3 7 7 .6-5.3 4.7 1.6 7.2L12 17.8 5.700 21.500l1.600-7.200L2 9.600 9 9z" }
   ],
 };
-
 const C = SITE_CONFIG, $ = (s, r = document) => r.querySelector(s), $$ = (s, r = document) => [...r.querySelectorAll(s)];
 const esc = s => String(s ?? "").replace(/[&<>"']/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
 const safeUrl = u => /^https?:\/\//i.test(u) ? u : "";
@@ -557,34 +464,30 @@ const ICONS = {
 };
 const SOCIALS = [["x", "X"], ["discord", "Discord"], ["youtube", "YouTube"], ["tiktok", "TikTok"]];
 const icon = k => `<svg viewBox="0 0 24 24" aria-hidden="true"><path d="${ICONS[k]}"/></svg>`;
-const NAV = [["inicio", "Inicio"], ["presentacion", "Presentación"], ["proyectos", "Proyectos"], ["servicios", "Servicios"], ["contacto", "Contacto"], ["redes", "Redes Sociales"], ["launcher", "Launcher"], ["tienda", "Tienda"]];
+const NAV = [["inicio", "Inicio"], ["presentacion", "Presentación"], ["proyectos", "Proyectos"], ["servicios", "Servicios"], ["contacto", "Contacto"], ["tienda", "Tienda"]];
 const img = (i, t) => `<div class="media"><div class="img"${i ? ` style="background-image:url('${esc(i)}')" role="img" aria-label="${esc(t)}"` : ""}></div></div>`;
 const fmtDate = d => { const x = new Date(d); return isNaN(x) ? "" : x.toLocaleDateString("es", { year: "numeric", month: "long", day: "numeric" }); };
-
 function init() {
   const r = document.documentElement.style;
   r.setProperty("--red", C.colors.primary); r.setProperty("--bg", C.colors.background); r.setProperty("--text", C.colors.text);
   $$("[data-brand]").forEach(e => e.textContent = C.brand.name);
   $$("[data-slogan]").forEach(e => e.textContent = C.brand.slogan);
   $("[data-desc]").textContent = C.brand.description;
-  const t = C.texts; [["about1", t.about1], ["launcher-text", t.launcherText], ["shop-text", t.shopText]].forEach(([k, v]) => $(`[data-${k}]`).textContent = v);
+  const t = C.texts; [["about1", t.about1], ["shop-text", t.shopText]].forEach(([k, v]) => $(`[data-${k}]`).textContent = v);
   $("#rights").textContent = C.rights;
-  $("#mail-addr").textContent = C.contact.email;
   const links = NAV.map(([id, l]) => `<a href="#${id}" data-route="${id}">${l}</a>`).join("");
   $("#nav").innerHTML = links + '<span class="ind"></span>'; $("#foot-nav").innerHTML = links;
   const soc = SOCIALS.filter(([k]) => safeUrl(C.links[k]));
   $("#social").innerHTML = soc.map(([k, n]) => `<div class="social">${icon(k)}<h3>${n}</h3><a class="btn" href="${esc(C.links[k])}" ${EXT}>Visitar ${n}</a></div>`).join("");
   $("#services").innerHTML = C.services.map(s => `<details class="svc"><summary><svg viewBox="0 0 24 24" aria-hidden="true"><path d="${s.icon}"/></svg><h3>${esc(s.title)}</h3><span class="d">${esc(s.description)}</span><i class="plus" aria-hidden="true"></i></summary><div class="more"><a class="btn" href="#contacto">Solicitar información</a></div></details>`).join("");
   NAV.forEach(([id]) => $("#v-" + id).insertAdjacentHTML("beforeend", pager(id)));
-  renderNews(); renderProjects("Todos"); renderLauncher(); renderShop();
+  renderNews(); renderProjects("Todos"); renderShop();
   $("#home-projects").innerHTML = projectCards(C.projects.filter(p => p.featured).slice(0, 3));
 }
-
 function pager(from, back) {
   const k = NAV.findIndex(n => n[0] === from), nx = NAV[k + 1] || NAV[0], last = !NAV[k + 1];
   return `<div class="pager">${back ? `<a class="pg" href="#${esc(back)}">← Volver</a>` : ""}<a class="pg" href="#${nx[0]}" aria-label="Siguiente página: ${nx[1]}">${nx[1]} ${last ? "↑" : "→"}</a></div>`;
 }
-
 let newsList = [];
 function renderNews() {
   newsList = C.news.filter(n => n.published).sort((a, b) => (b.featured - a.featured) || (new Date(b.date) - new Date(a.date)));
@@ -609,7 +512,6 @@ function goNews(el, step, to) {
   const L = st.list.length, old = st.idx; st.idx = to != null ? to : (st.idx + step + L) % L;
   if (st.idx !== old) paintNews(el, to != null ? (to > old ? 1 : -1) : step);
 }
-
 const projectCards = l => l.length ? l.map(p => `<button class="pcard" data-project="${esc(p.id)}">${img(p.image, p.title)}<div class="body"><span class="tag">${esc(p.status)}</span><h3>${esc(p.title)}</h3><ul class="facts">${p.facts.map(f => `<li>${esc(f)}</li>`).join("")}</ul></div></button>`).join("") : "";
 function renderProjects(cat) {
   const cats = ["Todos", ...new Set(C.projects.map(p => p.category))];
@@ -617,19 +519,11 @@ function renderProjects(cat) {
   $("#projects").innerHTML = projectCards(cat === "Todos" ? C.projects : C.projects.filter(p => p.category === cat));
   stagger($("#projects"));
 }
-
-function renderLauncher() {
-  const L = C.launcher, ready = ["available", "beta"].includes(L.status) && safeUrl(L.downloadUrl), b = $("#l-btn");
-  $("#l-status").textContent = !ready ? "Próximamente" : L.status === "beta" ? "Beta" : "Disponible";
-  if (ready) { b.href = L.downloadUrl; b.rel = "noopener noreferrer"; b.textContent = L.status === "beta" ? "Descargar beta para Windows" : "Descargar launcher"; b.removeAttribute("aria-disabled"); }
-  else { b.removeAttribute("href"); b.setAttribute("aria-disabled", "true"); b.textContent = "Descarga próximamente"; }
-}
 function renderShop() {
   const b = $("#shop-btn");
   b.href = C.links.kofi; b.target = "_blank"; b.rel = "noopener noreferrer"; b.textContent = "Ir a la tienda en Ko-fi";
   $("#products").innerHTML = C.products.map(p => `<article class="embed"><h3>${esc(p.title)}</h3>${p.description ? `<p class="muted">${p.description}</p>` : ""}<iframe src="${esc(p.url)}" title="${esc(p.title)}" loading="lazy" referrerpolicy="no-referrer"></iframe><a class="btn" href="${esc(p.url)}" ${EXT}>Abrir en Ko-fi</a></article>`).join("");
 }
-
 function showDetail(kind, id) {
   const it = (kind === "noticia" ? C.news.filter(n => n.published) : C.projects).find(x => x.id === id);
   if (!it) return false;
@@ -638,7 +532,6 @@ function showDetail(kind, id) {
   if (kind === "noticia") { const k = newsList.findIndex(n => n.id === it.id); buildNews($("#detail-news"), [...newsList.slice(k + 1), ...newsList.slice(0, k)]); if (!$("#detail-news").innerHTML) $("#detail-news").previousElementSibling.remove(); }
   return true;
 }
-
 let origin = "";
 const REDUCE = matchMedia("(prefers-reduced-motion: reduce)").matches;
 let cur = null, tok = 0;
@@ -663,7 +556,6 @@ function route() {
   $("#main").focus({ preventScroll: true }); moveInd();
 }
 addEventListener("hashchange", route);
-
 document.addEventListener("click", e => {
   const t = e.target.closest("[data-nv],[data-nv-i],[data-news],[data-project],[data-filter],[data-scroll],.burger"); if (!t) return;
   if (t.dataset.nv) goNews(t.closest(".nv-host"), +t.dataset.nv);
@@ -674,15 +566,7 @@ document.addEventListener("click", e => {
   else if ("scroll" in t.dataset) $("#home-projects").scrollIntoView({ behavior: "smooth", block: "center" });
   else { const o = $("#nav").classList.toggle("open"); t.setAttribute("aria-expanded", o); }
 });
-document.addEventListener("click", e => {
-  const b = e.target.closest("[data-copy]"); if (!b) return;
-  const txt = C.contact.email, btn = $("#copy-mail");
-  const ok = () => { btn.textContent = "¡Correo copiado!"; $("#copy-status").textContent = "Correo copiado al portapapeles"; clearTimeout(btn._t); btn._t = setTimeout(() => { btn.textContent = "Copiar correo"; $("#copy-status").textContent = ""; }, 2200); };
-  const old = () => { const ta = document.createElement("textarea"); ta.value = txt; ta.style.cssText = "position:fixed;opacity:0"; document.body.appendChild(ta); ta.select(); try { document.execCommand("copy") ? ok() : alert(txt); } catch (_) { alert(txt); } ta.remove(); };
-  navigator.clipboard && window.isSecureContext ? navigator.clipboard.writeText(txt).then(ok, old) : old();
-});
 document.addEventListener("click", e => { const a = e.target.closest("a[aria-disabled=true]"); if (a) e.preventDefault(); });
-
 (function () {
   const hb = $(".hero-bg");
   $(".terrain").innerHTML = [3, 4, 4, 6, 5, 7, 9, 8, 6, 5, 6, 4, 3, 3].map((h, i) => `<i style="--h:${h};--i:${i}"></i>`).join("");
@@ -694,47 +578,22 @@ try { init(); route(); } catch (err) { console.error(err); $("#v-inicio").hidden
   document.addEventListener("touchstart", e => { host = e.target.closest(".nv-host"); x0 = host ? e.touches[0].clientX : null; }, { passive: true });
   document.addEventListener("touchend", e => { if (x0 == null) return; const dx = e.changedTouches[0].clientX - x0; x0 = null; if (Math.abs(dx) > 50) goNews(host, dx < 0 ? 1 : -1); }, { passive: true });
 })();
-
-
-/* ---- Formulario de contacto ----
-   Sin formEndpoint abre la app de correo con asunto y mensaje listos.
-   Con formEndpoint (Formspree, FormSubmit, etc.) envía directo desde la página. */
 (function () {
-  const f = $("#cform"), st = $("#cform-status");
-  const build = () => {
-    const d = new FormData(f);
-    return { subject: d.get("asunto"), body: `Nombre: ${d.get("nombre")}\nCorreo: ${d.get("correo")}\n\n${d.get("mensaje")}` };
-  };
-  const mail = f.correo;
-  mail.addEventListener("input", () => mail.setCustomValidity(""));
-  mail.addEventListener("invalid", () => mail.setCustomValidity(mail.validity.valueMissing ? "Escribe tu correo para poder responderte." : "Escribe un correo válido, por ejemplo nombre@correo.com."));
-  const valid = () => f.checkValidity() || (f.reportValidity(), false);
+  const f = $("#cform"), st = $("#cform-status"), btn = f.querySelector("[type=submit]");
   f.addEventListener("submit", async e => {
-    e.preventDefault(); if (!valid()) return;
-    const { subject, body } = build();
-    if (C.contact.formEndpoint) {
-      try {
-        const data = new FormData(f);
-        data.append("_subject", subject); data.append("_replyto", data.get("correo")); data.append("_template", "table"); data.append("_captcha", "false");
-        const r = await fetch(C.contact.formEndpoint, { method: "POST", headers: { Accept: "application/json" }, body: data });
-        const j = await r.json().catch(() => ({}));
-        if (r.ok && j.success !== "false" && j.success !== false) { f.reset(); st.textContent = "¡Mensaje enviado! Te responderemos pronto."; return; }
-        console.warn("FormSubmit:", r.status, j);
-      } catch (err) { console.warn("FormSubmit:", err); }
-      st.textContent = "No pudimos enviar tu mensaje en este momento. Puedes usar «Copiar mensaje» y mandarlo a nuestro correo."; return;
-    }
-    location.href = `mailto:${C.contact.email}?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
-    st.textContent = "Se abrirá tu app de correo con el mensaje listo. Si no abre, usa «Copiar mensaje».";
-  });
-  $("#copy-msg").addEventListener("click", () => {
-    if (!valid()) return;
-    const { subject, body } = build(), txt = `Para: ${C.contact.email}\nAsunto: ${subject}\n\n${body}`;
-    if (!navigator.clipboard) { st.textContent = "Tu navegador no permite copiar."; return; }
-    navigator.clipboard.writeText(txt).then(() => st.textContent = "Mensaje copiado.", () => st.textContent = "No se pudo copiar.");
+    e.preventDefault();
+    if (!f.checkValidity()) return f.reportValidity();
+    const d = new FormData(f);
+    d.append("_subject", "Mira: " + d.get("asunto")); d.append("_replyto", d.get("correo"));
+    btn.disabled = true; st.textContent = "Enviando…";
+    try {
+      const r = await fetch(C.contact.formEndpoint, { method: "POST", headers: { Accept: "application/json" }, body: d });
+      const j = await r.json().catch(() => ({}));
+      if (r.ok && String(j.success) !== "false") { f.reset(); st.textContent = "Mensaje enviado. Te respondemos pronto."; btn.disabled = false; return; }
+    } catch (_) {}
+    f.submit();
   });
 })();
-
-/* ---- Aparición al hacer scroll ---- */
 (function () {
   const els = $$("#home-projects .pcard, #v-inicio .wrap:not(.cta)>h2, #v-inicio .cta>*, .team");
   els.forEach((e, i) => { e.classList.add("rv"); e.style.setProperty("--rd", (e.matches(".pcard") ? (i % 3) * 110 : 0) + "ms"); });
@@ -743,8 +602,6 @@ try { init(); route(); } catch (err) { console.error(err); $("#v-inicio").hidden
   const io = new IntersectionObserver(en => en.forEach(x => { if (x.isIntersecting) { io.unobserve(x.target); done(x.target); } }), { threshold: .12, rootMargin: "0px 0px -6% 0px" });
   els.forEach(e => io.observe(e));
 })();
-
-/* ---- Pantalla de entrada y reproductor ---- */
 (function () {
   const list = C.playlist || [], pl = $("#player"), au = new Audio(), ico = $("#pl-ico");
   const PLAY = "M8 5v14l11-7z", PAUSE = "M6 5h4v14H6zM14 5h4v14h-4z";
@@ -792,8 +649,6 @@ try { init(); route(); } catch (err) { console.error(err); $("#v-inicio").hidden
   });
   $("#enter").focus();
 })();
-
-/* ---- Movimiento extra ---- */
 (function () {
   const root = document.documentElement;
   const bar = document.createElement("div"); bar.className = "progress"; bar.setAttribute("aria-hidden", "true"); document.body.prepend(bar);
@@ -804,14 +659,12 @@ try { init(); route(); } catch (err) { console.error(err); $("#v-inicio").hidden
     if (!REDUCE) { const h = $(".hero-in"); if (h) { h.style.setProperty("--py", Math.min(y, 600) * .18); h.style.setProperty("--po", Math.max(0, 1 - y / 700)); } }
     tick = false; }); };
   addEventListener("scroll", onScroll, { passive: true }); onScroll();
-
   document.addEventListener("click", e => {
     const b = e.target.closest(".btn"); if (!b || REDUCE || b.disabled || b.getAttribute("aria-disabled") === "true") return;
     const r = b.getBoundingClientRect(), s = Math.max(r.width, r.height) * 2, d = document.createElement("span");
     d.className = "rip"; d.style.cssText = `width:${s}px;height:${s}px;left:${e.clientX - r.left - s / 2}px;top:${e.clientY - r.top - s / 2}px`;
     b.appendChild(d); setTimeout(() => d.remove(), 650);
   });
-
   if (matchMedia("(pointer: fine)").matches && !REDUCE) {
     let cur = null;
     const reset = el => { if (el) { el.style.removeProperty("--rx"); el.style.removeProperty("--ry"); } };
@@ -823,7 +676,6 @@ try { init(); route(); } catch (err) { console.error(err); $("#v-inicio").hidden
       el.style.setProperty("--rx", (-y * 7).toFixed(2) + "deg"); el.style.setProperty("--ry", (x * 9).toFixed(2) + "deg");
     }, { passive: true });
   }
-
   const hb = $(".hero-bg");
   if (hb && !REDUCE && matchMedia("(pointer: fine)").matches) {
     const cv = document.createElement("canvas"); cv.className = "embers"; cv.setAttribute("aria-hidden", "true"); hb.appendChild(cv);
@@ -848,7 +700,6 @@ try { init(); route(); } catch (err) { console.error(err); $("#v-inicio").hidden
     frame();
   }
 })();
-
 </script>
 </body>
 </html>
